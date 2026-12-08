@@ -1,0 +1,23 @@
+Clean CPU Release build — OMNI v0.2.0
+
+Compiler: GCC 14.2
+Build system: CMake
+Configuration: Release, OMNI_ENABLE_CUDA=OFF
+
+CTest:
+1/1 test executable passed
+3 test groups passed:
+- hand-computed Max-Plus example
+- deterministic seeded repeatability
+- invalid shapes, buffer sizes, non-finite values, and overflow
+
+Benchmark:
+backend=cpu_reference
+seed=0x0BADC0DE
+batch=64 outputs=256 features=256 repeats=20
+checksum=604106.681706905
+
+Timing is machine- and environment-specific and is intentionally not presented as a speedup claim.
+
+CUDA compilation/device execution: NOT VERIFIED (CUDA toolkit/device unavailable in the build environment).
+Rust runtime: NOT IMPLEMENTED in this release.
